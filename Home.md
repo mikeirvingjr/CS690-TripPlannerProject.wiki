@@ -20,3 +20,8 @@ We create software that will help track trips and expenses.  The system should b
 * UC4: Compare Trips
   * [FR4-1: User selects multiple trips to compare](https://github.com/mikeirvingjr/CS690-TripPlannerProject/issues/11)
   * [FR4-2: The system compares trips and returns results](https://github.com/mikeirvingjr/CS690-TripPlannerProject/issues/12)
+
+### Non-Functional Requirements
+* [NF-1: User data (personal information) should be protected from unauthorized access, breaches, and cyberattacks](https://github.com/mikeirvingjr/CS690-TripPlannerProject/issues/13)
+* [NF-2: The system should have an easy to navigate user interface](https://github.com/mikeirvingjr/CS690-TripPlannerProject/issues/14)
+* [NF-3: The system should be compatible with desktops, laptops, tablets, and smartphones](https://github.com/mikeirvingjr/CS690-TripPlannerProject/issues/15)
