@@ -1,3 +1,5 @@
+![DomainModel](https://github.com/user-attachments/assets/5c4bb262-5175-4563-96e6-2bf2010e4456)
+
 * User
   * Email Address
   * Password
