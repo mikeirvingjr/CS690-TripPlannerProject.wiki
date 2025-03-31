@@ -1,10 +1,9 @@
-# Domain Models
-
 * User
   * Email Address
   * Password
 
 * Budget
+  * Amount
 
 * Trip
   * Name
@@ -12,9 +11,10 @@
   * Start Date
   * End Date
 
-* TripItem
+* Trip Item
   * Name
   * Destination
   * Start Date
   * Duration
   * Cost
+  * Item Type
