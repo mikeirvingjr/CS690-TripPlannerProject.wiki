@@ -63,7 +63,48 @@ Note: The system tracks the total cost of the trip against the budget and the to
   * Over budget: $${\color{red}Red}$$
 
 ### Editing an existing trip
+* menu item: EDIT TRIPS
+
+![image](https://github.com/user-attachments/assets/401e3ad7-4dcd-4807-9eec-22e39e7c7c0b)
+
+* System will display all existing trips 
+
+![image](https://github.com/user-attachments/assets/2f45f6e7-1622-4a06-a092-903d54c041e4)
+
+* Selecting a trip will take it into editing mode
+
+* Here you can change the values of the existing trip (or hit the ENTER key to keep the existing information the same)
+   * Once all the trip information is saved, the system will enter the item mode where the user can add, edit, or remove items
+
+![image](https://github.com/user-attachments/assets/9a39c132-713c-45c8-8496-e9858eccd21c)
 
 ### Editing existing items on trip
 
+* menu item: EDIT ITEMS
+
+![image](https://github.com/user-attachments/assets/d8bdccc1-d214-40c7-b8c1-289331272bbc)
+
+The system will display the names of the existing items on the trip.
+The user will be able to select which item to edit
+
+![image](https://github.com/user-attachments/assets/75727f0b-e614-4300-a864-dd2b4856d024)
+
+In this mode, the user can edit the trip item information or press ENTER to use the previous values
+
+![image](https://github.com/user-attachments/assets/af900caa-7c21-46f5-b7fd-76ea7e4f794f)
+
+Once all the information has been entered, the system will save the item and the trip to a file.
+
 ### Removing items from trip
+* menu item: REMOVE ITEMS
+
+![image](https://github.com/user-attachments/assets/8b463398-5320-4891-9064-d2126d8e8b2a)
+
+
+Here the user is able to bulk select as many items as they want to remove from a trip
+
+![image](https://github.com/user-attachments/assets/8a81014a-ebef-439a-a7bf-03478990d3db)
+
+### Quitting the application
+* CTRL + C
+* menu item: QUIT on main screen
