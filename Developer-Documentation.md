@@ -27,3 +27,9 @@ This document will demonstrate how to replicate the development environment for 
   * test locally and test to see if passes
   * commit/push your changes
   * create a pull request
+
+### Releases
+* CD to solution directory
+* dotnet publish
+* zip up project files according to your operating system
+* create a new release in GitHub with the appropriate version number and notes
