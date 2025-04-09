@@ -7,7 +7,7 @@ This document is designed to assist in running and maintaining the application
 * Unarchive release to your desired location
 
 ### Running the executable
-* Install the .NET runtime
+* Install the [.NET runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 * Open up a terminal
 * Navigate to the directory where the project was installed
 * Run the following command
