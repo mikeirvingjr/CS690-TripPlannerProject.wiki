@@ -15,7 +15,7 @@ This document is designed to demonstrate how to use and run the application
 
 ![image](https://github.com/user-attachments/assets/0572d37d-3df5-40da-9913-ef7e0cc81458)
 
-### Creating a trip
+#### Creating a trip
 * menu item: ADD TRIP
 
 ![image](https://github.com/user-attachments/assets/10db539a-d55a-4cca-b017-c71d24a40777)
@@ -32,7 +32,7 @@ This document is designed to demonstrate how to use and run the application
 
 * Once user selects *DONE*, the system will save the trip to a file.
 
-### Adding items to trip
+#### Adding items to trip
 * menu item: ADD ITEM
 
 ![image](https://github.com/user-attachments/assets/de9abb84-aaf6-458d-9604-66eb6f7b84ff)
@@ -62,7 +62,7 @@ Note: The system tracks the total cost of the trip against the budget and the to
   * Budget almost exeeded: $${\color{yellow}Yellow}$$
   * Over budget: $${\color{red}Red}$$
 
-### Editing an existing trip
+#### Editing an existing trip
 * menu item: EDIT TRIPS
 
 ![image](https://github.com/user-attachments/assets/401e3ad7-4dcd-4807-9eec-22e39e7c7c0b)
@@ -78,7 +78,7 @@ Note: The system tracks the total cost of the trip against the budget and the to
 
 ![image](https://github.com/user-attachments/assets/9a39c132-713c-45c8-8496-e9858eccd21c)
 
-### Editing existing items on trip
+#### Editing existing items on trip
 
 * menu item: EDIT ITEMS
 
@@ -95,7 +95,7 @@ In this mode, the user can edit the trip item information or press ENTER to use 
 
 Once all the information has been entered, the system will save the item and the trip to a file.
 
-### Removing items from trip
+#### Removing items from trip
 * menu item: REMOVE ITEMS
 
 ![image](https://github.com/user-attachments/assets/8b463398-5320-4891-9064-d2126d8e8b2a)
