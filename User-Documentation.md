@@ -57,12 +57,12 @@ This document is designed to demonstrate how to use and run the application
 * The trip and all of its items will be on display.
 * The user can continue to add, remove, or edit items until the *DONE* button is hit to exit from the existing trip.
 
-Note: The system tracks the total cost of the trip against the budget and the total cost will turn a special color for the following conditions
+Note: The system tracks the total cost of the trip against the budget and the total cost as well as the bars will turn a special color for the following conditions
   * Within Budget: $${\color{green}Green}$$
   * Budget almost exeeded: $${\color{yellow}Yellow}$$
   * Over budget: $${\color{red}Red}$$
 
-#### Editing an existing trip
+#### Editing an existing trip $${\color{red}UPDATED}$$
 * menu item: EDIT TRIPS
 
 ![image](https://github.com/user-attachments/assets/401e3ad7-4dcd-4807-9eec-22e39e7c7c0b)
@@ -70,6 +70,10 @@ Note: The system tracks the total cost of the trip against the budget and the to
 * System will display all existing trips 
 
 ![image](https://github.com/user-attachments/assets/2f45f6e7-1622-4a06-a092-903d54c041e4)
+
+NOTE: users now have the ability to cancel if no changes are desired
+
+![image](https://github.com/user-attachments/assets/1a0710c6-e3a5-4974-ad43-a3a725880f00)
 
 * Selecting a trip will take it into editing mode
 
@@ -95,15 +99,35 @@ In this mode, the user can edit the trip item information or press ENTER to use 
 
 Once all the information has been entered, the system will save the item and the trip to a file.
 
-#### Removing items from trip
+#### Removing items from trip $${\color{red}UPDATED}$$
 * menu item: REMOVE ITEMS
 
 ![image](https://github.com/user-attachments/assets/8b463398-5320-4891-9064-d2126d8e8b2a)
 
+NOTE: users now have the ability to Cancel if no changes are desired
+![image](https://github.com/user-attachments/assets/00fd73f2-e02b-4b47-8458-234afc18838b)
 
 Here the user is able to bulk select as many items as they want to remove from a trip
 
 ![image](https://github.com/user-attachments/assets/8a81014a-ebef-439a-a7bf-03478990d3db)
+
+#### Analyzing trips $${\color{red}NEW}$$
+* menu item ANALYZE TRIPS
+
+![image](https://github.com/user-attachments/assets/b56b80d9-9c3e-4516-ae3c-8c2ae0a61f23)
+
+Here the user is able to see a graphical breakdown of the budget in relation of the trip
+
+![image](https://github.com/user-attachments/assets/506f2273-ed5d-4fc1-a194-f48413c6f469)
+
+Once the trip is selected, the analysis begins
+
+![image](https://github.com/user-attachments/assets/c33fb9a6-3e05-4a8b-bd3e-6a5b51b9a22b)
+
+Note: The system tracks the total cost of the trip against the budget and the total cost will turn a special color for the following conditions
+  * Within Budget: $${\color{green}Green}$$
+  * Budget almost exceeded: $${\color{yellow}Yellow}$$
+  * Over budget: $${\color{red}Red}$$
 
 ### Quitting the application
 * CTRL + C
