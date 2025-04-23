@@ -164,7 +164,16 @@ Trip 1
 
 Trip 2
 
+![image](https://github.com/user-attachments/assets/acd69e15-0ea2-4b90-b054-a01e0dcc9e81)
 
+
+Next, the system will show the comparative results and inform the user of the best trip
+
+
+![image](https://github.com/user-attachments/assets/2187d3b0-8b12-4cf7-a616-71c2cace87ad)
+
+
+Note: If there is a tie, or the user has compared a single trip, the results will be inconclusive
 
 ### Quitting the application
 * CTRL + C
