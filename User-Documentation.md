@@ -79,10 +79,14 @@ NOTE: users now have the ability to cancel if no changes are desired
 
 * Here you can change the values of the existing trip (or hit the ENTER key to keep the existing information the same)
    * Once all the trip information is saved, the system will enter the item mode where the user can add, edit, or remove items
-
+   
 ![image](https://github.com/user-attachments/assets/9a39c132-713c-45c8-8496-e9858eccd21c)
 
-#### Editing existing items on trip
+Note: As of v1.2, the system adds a new menu item EDIT DETAILS which will allow the user to edit the existing trip information.
+
+![image](https://github.com/user-attachments/assets/52f61d11-9e7f-41db-9d9e-0744f5779e3a)
+
+#### Editing existing items on trip $${\color{red}UPDATED}$$
 
 * menu item: EDIT ITEMS
 
@@ -98,6 +102,12 @@ In this mode, the user can edit the trip item information or press ENTER to use 
 ![image](https://github.com/user-attachments/assets/af900caa-7c21-46f5-b7fd-76ea7e4f794f)
 
 Once all the information has been entered, the system will save the item and the trip to a file.
+
+Note: The system will now remember the selection of the item type and duration type when editing (the selected choice will appear first)
+
+![image](https://github.com/user-attachments/assets/15010f37-6a75-4562-b09b-6167b3bceeef)
+
+![image](https://github.com/user-attachments/assets/8315808c-40ec-46a0-a1a7-601e98af2810)
 
 #### Removing items from trip $${\color{red}UPDATED}$$
 * menu item: REMOVE ITEMS
@@ -128,6 +138,33 @@ Note: The system tracks the total cost of the trip against the budget and the to
   * Within Budget: $${\color{green}Green}$$
   * Budget almost exceeded: $${\color{yellow}Yellow}$$
   * Over budget: $${\color{red}Red}$$
+
+Note: As of v1.2, the system will allow a user to analyze a single trip within the edit trips menu
+
+![image](https://github.com/user-attachments/assets/0fda8f64-78fd-4bea-95a0-34745a211213)
+
+Here is an example of the single analyzer
+
+![image](https://github.com/user-attachments/assets/acd69e15-0ea2-4b90-b054-a01e0dcc9e81)
+
+#### Comparing trips $${\color{red}NEW}$$
+* menu item COMPARE TRIPS
+
+![image](https://github.com/user-attachments/assets/a4b1bc9b-440e-4733-91c0-a4d4cb65d957)
+
+Here the user is able to select one or more trips to compare
+
+![image](https://github.com/user-attachments/assets/86f643ed-16aa-407e-9c7a-90ee5a752913)
+
+The system will display the analyzed results trip by trip
+
+Trip 1
+
+![image](https://github.com/user-attachments/assets/095aaad1-4c47-432a-a899-d3241532db74)
+
+Trip 2
+
+
 
 ### Quitting the application
 * CTRL + C
